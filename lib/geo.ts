@@ -34,4 +34,12 @@ export const STATES: GeoState[] = [
     { name: "Gwale", wards: ["Gwale", "Dorayi", "Goron Dutse"] },
     { name: "Tarauni", wards: ["Daurawa", "Gyadi-Gyadi Arewa", "Kauyen Alu"] },
   ] },
+   { id: "borno", name: "Borno", code: "08", lgas: [
+    { name: "Maiduguri", wards: ["Bolori I", "Gwange I", "Shehuri North"] },
+    { name: "Jere", wards: ["Dusuman", "Mashamari", "Khaddamari"] },
+    { name: "Konduga", wards: ["Konduga", "Mailari", "Auno"] },
+    { name: "Biu", wards: ["Biu Central", "Mandaragirau", "Buratai"] },
+    { name: "Bama", wards: ["Bama Central", "Banki", "Soye"] },
+    { name: "Monguno", wards: ["Monguno Central", "Kuya", "Ngurno"] },
+  ] },
 ];
