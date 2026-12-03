@@ -42,4 +42,12 @@ export const STATES: GeoState[] = [
     { name: "Bama", wards: ["Bama Central", "Banki", "Soye"] },
     { name: "Monguno", wards: ["Monguno Central", "Kuya", "Ngurno"] },
   ] },
+    { id: "kaduna", name: "Kaduna", code: "18", lgas: [
+    { name: "Kaduna North", wards: ["Kawo", "Tudun Wada", "Unguwan Dosa"] },
+    { name: "Kaduna South", wards: ["Makera", "Television", "Barnawa"] },
+    { name: "Chikun", wards: ["Narayi", "Sabon Tasha", "Gwagwada"] },
+    { name: "Igabi", wards: ["Rigachikun", "Turunku", "Kakau"] },
+    { name: "Zaria", wards: ["Dutsen Abba", "Kwarbai A", "Tudun Jukun"] },
+    { name: "Jema’a", wards: ["Kafanchan A", "Kafanchan B", "Takau"] },
+  ] },
 ];
