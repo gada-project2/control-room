@@ -50,4 +50,20 @@ export const STATES: GeoState[] = [
     { name: "Zaria", wards: ["Dutsen Abba", "Kwarbai A", "Tudun Jukun"] },
     { name: "Jema’a", wards: ["Kafanchan A", "Kafanchan B", "Takau"] },
   ] },
+    { id: "katsina", name: "Katsina", code: "20", lgas: [
+    { name: "Katsina", wards: ["Kofar Marusa", "Kofar Guga", "Dutsin Kura"] },
+    { name: "Daura", wards: ["Daura Gari", "Sabon Gari", "Zango"] },
+    { name: "Funtua", wards: ["Funtua Central", "Maigamji", "Dukke"] },
+    { name: "Malumfashi", wards: ["Malumfashi Central", "Kwarin Gwamna", "Yaya"] },
+    { name: "Mani", wards: ["Mani Central", "Dantanoma", "Kankara Road"] },
+    { name: "Kankara", wards: ["Kankara Central", "Gafiyawa", "Mabai"] },
+  ] },
+  { id: "nasarawa", name: "Nasarawa", code: "25", lgas: [
+    { name: "Lafia", wards: ["Akurba", "Shabu", "Wakwa"] },
+    { name: "Karu", wards: ["Mararaba", "Karu Central", "Uke"] },
+    { name: "Keffi", wards: ["Keffi Central", "Angwan Jaba", "Sabon Gari"] },
+    { name: "Akwanga", wards: ["Akwanga North", "Akwanga South", "Andaha"] },
+    { name: "Doma", wards: ["Doma Central", "Alagye", "Rukubi"] },
+    { name: "Nasarawa", wards: ["Nasarawa Central", "Ara", "Gwanje"] },
+  ] },
 ];
